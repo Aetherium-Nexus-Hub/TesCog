@@ -1,20 +1,38 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Tesana Cognitive Engine (TesCog)
 
-# Run and deploy your AI Studio app
+**Description:** BRNS State Vector Simulation Sandbox.
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/a2e04a6a-72b2-49fc-8589-6d7febcabd51
+TesCog (Tesana Cognitive Engine) provides an advanced simulation sandbox for BRNS state vector modeling and cognitive state analysis. It allows researchers and developers to simulate, visualize, and analyze complex vector state transitions in real time.
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+*   **State Vector Simulation:** High-performance calculation and simulation of BRNS state vectors.
+*   **Interactive Sandbox:** Real-time parameter tuning and visualization of cognitive states.
+*   **Telemetry Integration:** Export simulation data for deep analysis and tracking.
 
+## Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+*   Node.js
+
+### Local Development
+
+1.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+2.  **Run the application:**
+    ```bash
+    npm run dev
+    ```
+
+## Contribution
+
+Contributions to simulation algorithms and UI components are welcome.
+
+## License
+
+[License Information]
